@@ -5,6 +5,7 @@ PKG_CPPFLAGS = -I../inst/include -I.
 
 PKG_CXXFLAGS = $(SHLIB_OPENMP_CXXFLAGS)
 
+
 #F77 = $(GCCBASE)/bin/gfortran
 #FC = $F77
 #FLIBS = -L$(GCCBASE)/bin/gfortran
